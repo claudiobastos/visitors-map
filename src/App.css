@@ -1,0 +1,11 @@
+.app {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 2rem 1.5rem;
+}
+
+.lede {
+  font-size: 1.125rem;
+  line-height: 1.5;
+  color: #1b1c1c;
+}
